@@ -8,7 +8,7 @@ tags:
 # Menú fin de semana y festivos - 29,50€
 
 |Pisto castellano con huevo|
-|Verdinas con langostinos|
+|Callos con garbanzos|
 |Sopa castellana|
 |Revuelto de setas con jamón|
 |Ensalada con rulo de cabra, frutos secos y balsámico de frutos rojos|
