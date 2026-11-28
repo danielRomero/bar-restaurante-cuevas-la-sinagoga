@@ -8,18 +8,18 @@ tags:
 # Menú fin de semana y festivos - 29,50€
 
 |Pisto castellano con huevo|
-|Callos con garbanzos|
-|Sopa castellana|
-|Revuelto de setas con jamón|
+|Ensaladilla con gambas|
+|Sopa de marisco|
+|Fabada|
 |Ensalada con rulo de cabra, frutos secos y balsámico de frutos rojos|
 
 ------
 
-|Huevos rotos con jamón ibérico|
-|Picaña de ternera|
+|Carrilleras en salsa|
 |Cachopo|
+|Solomillo de cerdo con salsa de champiñones|
 |Rabo de toro al vino tinto|
-|Salmón a la plancha|
+|Bacalao rebozado|
 
 <!-- |Cordero asado|eligiendo este segundo plato se añade 10€ al menú, en total 36€| -->
 
