@@ -9,7 +9,8 @@ tags:
 
 |Sopa castellana|
 |Pimientos rellenos de merluza y gambas|
-|Judías con almejas|
+|Cocido montañés|
+|Migas|
 |Pisto castellano con huevo|
 |Ensalada con rulo de cabra, frutos secos y balsámico de frutos rojos|
 
