@@ -16,7 +16,6 @@ tags:
 
 |Carrilleras en salsa|
 |Picaña|
-|Entrecot|
 |Codillo al horno|
 |Bacalao rebozado|
 
