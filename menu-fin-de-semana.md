@@ -5,23 +5,27 @@ tags:
   - menu-fin-de-semana
 ---
 
-# Menú fin festivos - 20,00€
+# Menú fin de semana y festivos - 29,50€
 
-|Cocido montañés|
+|Sopa castellana|
+|Sopa de marisco|
 |Migas|
+|Pimientos del piquillo rellenos de merluza y gambas|
+|Revuelto de setas con jamón|
 |Pisto castellano con huevo|
 |Ensalada con rulo de cabra, frutos secos y balsámico de frutos rojos|
 
 ------
 
-|Carrilleras en salsa|
-|Picaña|
-|Codillo al horno|
+|Rabo de toro al vino tinto|
+|Cachopo|
+|Entrecot|
+|Solomillo de cerdo con salsa roquefort|
 |Bacalao rebozado|
 
 <!-- |Cordero asado|eligiendo este segundo plato se añade 10€ al menú, en total 36€| -->
 
-20,00€ - Vino, gaseosa, agua y postre incluidos
+29,50€ - Vino, gaseosa, agua y postre incluidos
 
 {% include closing-for-vacations-message.md %}
 
