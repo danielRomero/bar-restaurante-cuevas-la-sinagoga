@@ -9,7 +9,6 @@ tags:
 
 |Sopa castellana|
 |Sopa de marisco|
-|Migas|
 |Pimientos del piquillo rellenos de merluza y gambas|
 |Revuelto de setas con jamón|
 |Pisto castellano con huevo|
