@@ -7,10 +7,9 @@ tags:
 
 # Menú fin de semana y festivos - 29,50€
 
-|Sopa castellana|
+|Fabada|
 |Sopa de marisco|
-|Pimientos del piquillo rellenos de merluza y gambas|
-|Revuelto de setas con jamón|
+|Ensaladilla con gambas|
 |Pisto castellano con huevo|
 |Ensalada con rulo de cabra, frutos secos y balsámico de frutos rojos|
 
@@ -18,7 +17,7 @@ tags:
 
 |Rabo de toro al vino tinto|
 |Cachopo|
-|Entrecot|
+|Carrillada en salsa|
 |Solomillo de cerdo con salsa roquefort|
 |Bacalao rebozado|
 
