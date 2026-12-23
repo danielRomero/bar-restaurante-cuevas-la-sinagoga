@@ -1,6 +1,6 @@
 ---
 title: Cerrado por Vacaciones
-published: false
+published: true
 tags:
   - closed
 redirect_from:
@@ -15,9 +15,9 @@ redirect_from:
 
 # Cerrado por vacaciones.
 
-Del lunes 14 de septiembre al martes 6 de octubre.
+Del lunes 28 de diciembre al martes 5 de enero.
 
-Volvemos el miércoles 7 de octubre.
+Volvemos el miércoles 6 de enero.
 
 
 {% include footer-only-address.md %}
