@@ -7,7 +7,7 @@ tags:
 
 # Menú fin de semana y festivos - 29,50€
 
-|Sopa de fideos|
+|Sopa de cocido|
 |Sopa castellana|
 |Risoto de setas|
 |Pisto castellano con huevo|
