@@ -7,10 +7,9 @@ tags:
 
 # Menú fin de semana y festivos - 29,50€
 
-|Judias blancas|
+|Sopa de fideos|
 |Sopa castellana|
-|Trigueros envueltos en bacon|
-|Migas|
+|Risoto de setas|
 |Pisto castellano con huevo|
 |Ensalada con rulo de cabra, frutos secos y balsámico de frutos rojos|
 
@@ -18,9 +17,9 @@ tags:
 
 |Rabo de toro al vino tinto|
 |Entrecot|
-|Carrillada en salsa|
-|Picaña|
-|Salmón a la plancha|
+|Solomillo de cerdo con salsa roquefort|
+|Cachopo|
+|Bonito a la plancha|
 
 <!-- |Cordero asado|eligiendo este segundo plato se añade 10€ al menú, en total 36€| -->
 
